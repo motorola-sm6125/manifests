@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/motorola/doha" name="motorola-sm6125/android_device_motorola_doha" revision="lineage-24.0" remote="github" />
+  <project path="device/motorola/rav" name="motorola-sm6125/android_device_motorola_rav" revision="lineage-24.0" remote="github" />
+  <project path="device/motorola/sofia" name="motorola-sm6125/android_device_motorola_sofia" revision="lineage-24.0" remote="github" />
+  <project path="device/motorola/sofiap" name="motorola-sm6125/android_device_motorola_sofiap" revision="lineage-24.0" remote="github" />
+  <project path="device/motorola/sm6125-common" name="motorola-sm6125/android_device_motorola_sm6125-common" revision="lineage-24.0" remote="github" />
+  <project path="hardware/motorola" name="LineageOS/android_hardware_motorola" revision="lineage-24.0" remote="github" />
+  <project path="kernel/motorola/sm6125" name="motorola-sm6125/android_kernel_motorola_sm6125" revision="lineage-24.0" remote="github" />
+  <project path="vendor/motorola/doha" name="motorola-sm6125/proprietary_vendor_motorola_doha" revision="lineage-24.0" remote="github" />
+  <project path="vendor/motorola/rav" name="motorola-sm6125/proprietary_vendor_motorola_rav" revision="lineage-24.0" remote="github" />
+  <project path="vendor/motorola/sofia" name="motorola-sm6125/proprietary_vendor_motorola_sofia" revision="lineage-24.0" remote="github" />
+  <project path="vendor/motorola/sofiap" name="motorola-sm6125/proprietary_vendor_motorola_sofiap" revision="lineage-24.0" remote="github" />
+  <project path="vendor/motorola/sm6125-common" name="motorola-sm6125/proprietary_vendor_motorola_sm6125-common" revision="lineage-24.0" remote="github" />
+</manifest>
